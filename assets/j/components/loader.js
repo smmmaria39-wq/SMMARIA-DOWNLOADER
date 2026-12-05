@@ -1,0 +1,1 @@
+export function setLoading(element, loading, label='Loading…'){ if(!element)return; element.disabled=loading; element.dataset.originalLabel ||= element.textContent; element.textContent=loading?label:element.dataset.originalLabel; }

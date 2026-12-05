@@ -1,0 +1,1 @@
+export function renderHeader(){ return document.querySelector('.site-header'); }

@@ -1,0 +1,1 @@
+export function renderFooter(){ return document.querySelector('.site-footer'); }

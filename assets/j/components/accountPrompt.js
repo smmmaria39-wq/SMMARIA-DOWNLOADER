@@ -1,0 +1,1 @@
+export function accountPromptUrl(){ return 'login.html'; }

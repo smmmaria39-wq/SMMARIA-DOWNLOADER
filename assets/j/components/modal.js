@@ -1,0 +1,1 @@
+export function closeModal(modal){ modal?.classList.remove('is-open'); }
