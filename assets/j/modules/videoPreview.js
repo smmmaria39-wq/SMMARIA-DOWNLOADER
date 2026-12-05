@@ -1,0 +1,1 @@
+export function clearPreview(target){ if(target) target.replaceChildren(); }

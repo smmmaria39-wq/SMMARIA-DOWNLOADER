@@ -1,0 +1,1 @@
+export { getGuestId } from '../utils/storage.js';

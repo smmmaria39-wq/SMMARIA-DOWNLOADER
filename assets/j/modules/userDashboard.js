@@ -1,0 +1,1 @@
+export { getCurrentUser } from '../services/user.service.js';

@@ -1,0 +1,1 @@
+export function isGuestAllowedFormat(format){ return String(format).toLowerCase() === 'mp4'; }

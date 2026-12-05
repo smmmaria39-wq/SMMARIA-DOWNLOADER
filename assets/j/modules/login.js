@@ -1,0 +1,1 @@
+export { initAuthForms } from './auth.js';

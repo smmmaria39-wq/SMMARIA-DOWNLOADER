@@ -1,0 +1,1 @@
+export async function requestDownload(apiRequest, payload){ return apiRequest('/downloads/create',{method:'POST',body:JSON.stringify(payload)}); }

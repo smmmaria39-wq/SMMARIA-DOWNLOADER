@@ -1,0 +1,1 @@
+export { detectPlatform } from '../services/platform.service.js';
