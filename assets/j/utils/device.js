@@ -1,1 +1,1 @@
-
+export const isMobile = () => matchMedia('(max-width: 680px)').matches;
