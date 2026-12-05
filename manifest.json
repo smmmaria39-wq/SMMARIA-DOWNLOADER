@@ -1,0 +1,9 @@
+{
+  "name": "SMMARIA Video Downloader",
+  "short_name": "SMMARIA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1120",
+  "theme_color": "#101426",
+  "icons": []
+}

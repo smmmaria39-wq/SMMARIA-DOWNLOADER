@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download videos and images from supported social platforms with SMMARIA. MarkMellon — SMMARIA media download tools and platform guides.">
+  <meta name="theme-color" content="#f3f5f8">
+  <title>SMMARIA Video Downloader | SMMARIA Video Downloader | MarkMellon</title>
+  <link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/downloader.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+  <link rel="stylesheet" href="assets/css/tables.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="home" >
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="SMMARIA home">
+        <span class="brand-mark">S</span><span>SMMARIA<span class="brand-sub"> VIDEO DOWNLOADER</span></span>
+      </a>
+      <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav class="main-nav" data-main-nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#platforms">Platforms</a>
+        <a href="pages/faq.html">FAQ</a>
+        <a href="pages/about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-ghost button-small" href="login.html">Sign in</a>
+        <a class="button button-primary button-small" href="register.html">Create account</a>
+      </div>
+    </header>
+
+
+        <main>
+          <section class="hero section-shell">
+            <div class="hero-copy">
+              <span class="eyebrow"><span class="status-dot"></span> SIMPLE · FAST · ACCESSIBLE</span>
+              <h1>Save the content<br><span class="gradient-text">you love.</span></h1>
+              <p class="hero-lead">Paste a supported public video or image link and explore available download options with SMMARIA.</p>
+              <div class="trust-row"><span>✓ No account needed for free MP4</span><span>✓ Mobile-friendly</span></div>
+            </div>
+            <section class="download-panel" aria-labelledby="download-title">
+              <div class="panel-heading"><div><span class="eyebrow">ONLINE DOWNLOADER</span><h2 id="download-title">Start a download</h2></div><span class="panel-icon">↓</span></div>
+              <form id="download-form" class="download-form">
+                <label class="sr-only" for="media-url">Paste video or image URL</label>
+                <div class="url-field"><span class="url-icon">↗</span><input id="media-url" name="url" type="url" placeholder="Paste video or image link here..." required autocomplete="url"><button class="clear-input" type="button" data-clear-url aria-label="Clear link">×</button></div>
+                <button class="button button-primary button-wide" type="submit" id="process-button">Find download options <span>→</span></button>
+              </form>
+              <div class="supported-note"><span class="tiny-check">✓</span> Public links only · Availability varies by platform</div>
+              <div id="download-result" class="download-result" aria-live="polite"></div>
+            </section>
+          </section>
+          <section class="section-shell platform-section" id="platforms">
+            <div class="section-heading"><div><span class="eyebrow">SUPPORTED SOURCES</span><h2>One place for your platforms</h2></div><p>Choose a platform to see its downloader guide and current support notes.</p></div>
+            <div class="platform-grid">
+              <a class="platform-card" href="platforms/tiktok.html"><span class="platform-symbol">♪</span><span><strong>TikTok</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/instagram.html"><span class="platform-symbol">◎</span><span><strong>Instagram</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/facebook.html"><span class="platform-symbol">f</span><span><strong>Facebook</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/youtube.html"><span class="platform-symbol">▶</span><span><strong>YouTube</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/twitter.html"><span class="platform-symbol">𝕏</span><span><strong>X / Twitter</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/pinterest.html"><span class="platform-symbol">P</span><span><strong>Pinterest</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/reddit.html"><span class="platform-symbol">r</span><span><strong>Reddit</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/snapchat.html"><span class="platform-symbol">◉</span><span><strong>Snapchat</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/threads.html"><span class="platform-symbol">@</span><span><strong>Threads</strong><small>Open downloader guide</small></span><b>↗</b></a><a class="platform-card" href="platforms/twitch.html"><span class="platform-symbol">▣</span><span><strong>Twitch</strong><small>Open downloader guide</small></span><b>↗</b></a>
+            </div>
+          </section>
+          <section class="section-shell steps-section">
+            <div class="section-heading centered"><span class="eyebrow">HOW IT WORKS</span><h2>Three simple steps</h2></div>
+            <div class="steps-grid"><article class="step-card"><span class="step-number">01</span><h3>Copy a link</h3><p>Copy the public video or image URL from its original platform.</p></article><article class="step-card"><span class="step-number">02</span><h3>Paste it here</h3><p>SMMARIA checks the link and requests available media options.</p></article><article class="step-card"><span class="step-number">03</span><h3>Choose and save</h3><p>Choose an eligible format and save content you have permission to download.</p></article></div>
+          </section>
+          <section class="section-shell account-banner"><div><span class="eyebrow">MORE DOWNLOAD OPTIONS</span><h2>Create an account for eligible HD options</h2><p>Free MP4 downloads are available to guests when supported. Sign in to access additional quality options when available.</p></div><a class="button button-light" href="register.html">Create free account →</a></section>
+        </main>
+
+
+    <footer class="site-footer">
+      <div class="footer-main"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SMMARIA<span class="brand-sub"> VIDEO DOWNLOADER</span></span></a><p>Simple access to supported media download options.</p>
+      <div class="footer-links"><a href="pages/about.html">About</a><a href="pages/faq.html">FAQ</a><a href="pages/privacy-policy.html">Privacy</a><a href="pages/terms-of-service.html">Terms</a><a href="pages/contact.html">Contact</a></div></div>
+      <p class="footer-credit">MarkMellon · SMMARIA media tools and download guides</p>
+      <div class="footer-bottom"><span>© <span data-year></span> SMMARIA Video Downloader</span><span>Use responsibly. Respect creators' rights.</span></div>
+    </footer>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="assets/j/app.js"></script>
+</body>
+</html>
