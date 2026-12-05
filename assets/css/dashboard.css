@@ -1,0 +1,11 @@
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:22px}
+.stat-card{padding:21px;background:#fff;border:1px solid var(--line);border-radius:13px}
+.stat-card span{display:block;color:var(--muted);font-size:.82rem}
+.stat-card strong{display:block;font-size:1.9rem;margin-top:7px;color:var(--navy);letter-spacing:-.03em}
+.section-heading h2{font-size:1.32rem}
+.profile-avatar{width:62px;height:62px;border-radius:16px;display:grid;place-items:center;background:#edf1f7;color:var(--navy);font-size:1.8rem;font-weight:850;margin-bottom:17px}
+.settings-row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.settings-row h2{font-size:1.12rem;margin-bottom:5px}
+.settings-row p{color:var(--muted);margin:0}
+.settings-row select{background:#fff;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px}
+.settings-row code,.muted code{color:var(--navy);background:#f1f4f8;padding:2px 5px;border-radius:4px}
